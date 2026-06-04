@@ -1,0 +1,3 @@
+>>> import emotion_detection
+>>> emotion_detection.emotion_detector("I love this new technology.")
+{"emotionPredictions":[{"emotion":{"joy":0.98}}]}
